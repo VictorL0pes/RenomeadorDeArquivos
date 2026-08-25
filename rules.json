@@ -1,0 +1,14 @@
+{
+  "LAUDO": ["laudo", "laudo médico", "laudo pericial", "cid-10", "diagnóstico", "crm"],
+  "RG": ["registro geral", "carteira de identidade", "ssp", "filiação"],
+  "CPF": ["cadastro de pessoas físicas", "receita federal", "ministério da fazenda"],
+  "CNH": ["cnh", "carteira nacional de habilitação", "detran", "categoria", "permissão para dirigir"],
+  "COMPROVANTE_RESIDENCIA": ["comprovante de residência", "fatura", "conta de luz", "equatorial", "caema"],
+  "CTPS": ["carteira de trabalho", "ctps", "pis"],
+  "CERTIDAO_NASCIMENTO": ["certidão de nascimento", "livro a"],
+  "CERTIDAO_CASAMENTO": ["certidão de casamento", "contraentes", "regime de bens"],
+  "PROCURACAO": ["procuração", "outorgante", "outorgado"],
+  "EXTRATO_INSS": ["inss", "cnis", "extrato previdenciário", "benefício"],
+  "EXAME": ["resultado de exame", "hemograma", "laboratório", "tomografia"],
+  "RECEITA": ["receituário", "prescrição", "posologia", "uso contínuo"]
+}
